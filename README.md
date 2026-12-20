@@ -1,6 +1,6 @@
 # k-geometry-robust
 
-K1822 · 稳健几何谓词 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1822 · 稳健几何谓词 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 精确整数几何定向谓词 orient2d，无浮点舍入误差地判定三点逆时针 (+1)、顺时针 (-1) 或共线 (0) 并拒绝重合退化点对。
 
@@ -11,7 +11,7 @@ K1822 · 稳健几何谓词 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import geometry_robust;`：
 
 ```sh
-k add kense-labs/k-geometry-robust --version "^0.1.0"
+k add kense-labs/k-geometry-robust --version "^0.1.1"
 k lock
 k audit
 ```
